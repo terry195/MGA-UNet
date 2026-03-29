@@ -9,6 +9,7 @@ MGA-UNet 是一个基于 UNet 架构的医学图像分割模型。本项目提�
 ```bash
 conda create -n mgaunet python=3.8
 conda activate mgaunet
+
 ## 数据集
 
 本模型在以下三个公开医学图像分割数据集上进行训练与评估：
